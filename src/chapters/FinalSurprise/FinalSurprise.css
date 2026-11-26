@@ -1,0 +1,204 @@
+.final-wrapper { justify-content: center; }
+
+.final-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.final-question-card, .final-answer-card {
+  max-width: 540px;
+  width: 100%;
+  text-align: center;
+  padding: var(--space-2xl) var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.final-sparkles {
+  display: flex;
+  gap: var(--space-md);
+  font-size: 1.3rem;
+  color: var(--color-gold);
+}
+
+.final-question {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+  color: var(--text-primary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.final-answer-btns {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.final-reveal {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+  color: var(--text-primary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.final-divider {
+  width: 80px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  transform-origin: center;
+}
+
+.final-closing {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 420px;
+  margin: 0;
+  text-align: center;
+}
+
+.final-flowers {
+  font-size: 1.5rem;
+  letter-spacing: 0.5rem;
+}
+
+.final-answer-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xl);
+  width: 100%;
+}
+
+.final-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.final-restart {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.875rem;
+}
+
+/* ── Summary ── */
+.final-summary {
+  max-width: 540px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+}
+
+.summary-label {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  text-align: center;
+  margin: 0;
+}
+
+.summary-messages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.summary-bubble {
+  background: linear-gradient(135deg, #e1f5e9, #d4f0e0);
+  border-radius: 12px 12px 12px 2px;
+  padding: 0.65rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 92%;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+}
+
+.bubble-question {
+  font-size: 0.72rem;
+  color: #5a7a62;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.bubble-answer {
+  font-size: 0.95rem;
+  color: #2d4a35;
+}
+
+.bubble-skipped {
+  color: #9aaa9e;
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.summary-send {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-soft);
+}
+
+.summary-send-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Spider-Man button: red body, blue web accents */
+.summary-whatsapp-spiderman {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.8rem 1.8rem;
+  border-radius: var(--radius-full);
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(135deg, #c0392b 0%, #e74c3c 40%, #2980b9 100%);
+  box-shadow: 0 4px 16px rgba(192, 57, 43, 0.4), 0 2px 6px rgba(41, 128, 185, 0.3);
+  border: 1.5px solid rgba(255,255,255,0.15);
+  transition: all var(--transition-base);
+}
+
+.summary-whatsapp-spiderman::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 6px,
+    rgba(0,0,0,0.06) 6px,
+    rgba(0,0,0,0.06) 7px
+  );
+  pointer-events: none;
+}
+
+.summary-whatsapp-spiderman:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(192, 57, 43, 0.5), 0 4px 10px rgba(41, 128, 185, 0.4);
+}
+
+.summary-whatsapp-spiderman:active {
+  transform: translateY(0) scale(0.98);
+}

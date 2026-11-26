@@ -1,0 +1,121 @@
+.questions-header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.chapter-number {
+  font-family: var(--font-serif);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: var(--space-sm);
+}
+
+.questions-title {
+  margin: 0 0 var(--space-sm);
+}
+
+.questions-subtitle {
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.questions-card {
+  margin-bottom: var(--space-xl);
+}
+
+.questions-main {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-xl);
+  text-align: center;
+}
+
+.color-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+}
+
+.color-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+  border: 2px solid transparent;
+  background: var(--color-pink-pastel);
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.color-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--color-mauve);
+}
+
+.color-btn.selected {
+  border-color: var(--color-plum);
+  background: rgba(65,51,59,0.05);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.color-swatch {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-swatch);
+  border: 2px solid rgba(255,255,255,0.6);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  display: block;
+}
+
+.color-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  line-height: 1;
+}
+
+.color-reaction {
+  margin-top: var(--space-xl);
+  padding: var(--space-md) var(--space-lg);
+  background: linear-gradient(135deg, rgba(239,187,201,0.2), rgba(249,229,233,0.3));
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-soft);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.reaction-sparkle {
+  color: var(--color-gold);
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.color-reaction p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.questions-actions {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 400px) {
+  .color-grid { grid-template-columns: repeat(4, 1fr); }
+  .color-swatch { width: 28px; height: 28px; }
+}

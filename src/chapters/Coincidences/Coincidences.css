@@ -1,0 +1,171 @@
+.coincidences-progress {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: var(--space-xl);
+}
+
+.progress-pip {
+  width: 32px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-pink-pastel);
+  border: 1px solid var(--border-soft);
+  transition: background var(--transition-base);
+}
+
+.progress-pip.active { background: var(--color-pink-soft); border-color: var(--color-pink-soft); }
+
+.coincidences-card {
+  margin-bottom: var(--space-lg);
+}
+
+.coincidences-question {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 3vw, 1.35rem);
+  color: var(--text-primary);
+  margin: 0 0 var(--space-xl);
+  text-align: center;
+  line-height: 1.4;
+}
+
+.coincidences-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.option-btn {
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-soft);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  text-align: left;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.option-btn:hover {
+  border-color: var(--color-pink-soft);
+  color: var(--text-primary);
+  background: rgba(239,187,201,0.1);
+  transform: translateX(4px);
+}
+
+.option-btn.selected {
+  border-color: var(--color-mauve);
+  background: linear-gradient(135deg, rgba(239,187,201,0.2), rgba(217,184,196,0.15));
+  color: var(--text-primary);
+}
+
+.coincidences-response {
+  overflow: hidden;
+  margin-top: var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: linear-gradient(135deg, rgba(249,229,233,0.6), rgba(255,252,250,0.8));
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--color-pink-soft);
+}
+
+.coincidences-response p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.coincidences-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+/* ── Summary / WhatsApp ── */
+.coincidences-summary {
+  margin-bottom: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.summary-label {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+  text-align: center;
+  margin: 0;
+}
+
+.summary-messages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.summary-bubble {
+  background: linear-gradient(135deg, #e1f5e9, #d4f0e0);
+  border-radius: 12px 12px 12px 2px;
+  padding: 0.65rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 90%;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.bubble-question {
+  font-size: 0.72rem;
+  color: #5a7a62;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.bubble-answer {
+  font-size: 0.95rem;
+  color: #2d4a35;
+  font-weight: 400;
+}
+
+.bubble-skipped {
+  color: #9aaa9e;
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.summary-send {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-soft);
+}
+
+.summary-send-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.summary-whatsapp {
+  background: linear-gradient(135deg, #25d366, #1da851);
+  color: #fff;
+  gap: 8px;
+  padding: 0.75rem 1.75rem;
+  font-size: 0.95rem;
+}
+
+.summary-whatsapp:hover {
+  background: linear-gradient(135deg, #1da851, #25d366);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.35);
+}

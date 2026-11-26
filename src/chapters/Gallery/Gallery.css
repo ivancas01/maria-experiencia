@@ -1,0 +1,197 @@
+/* ── Stack view ── */
+.gallery-stack-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.gallery-stack {
+  position: relative;
+  width: 320px;
+  height: 440px;
+  cursor: pointer;
+  outline: none;
+}
+
+.gallery-stack:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 8px;
+  border-radius: var(--radius-md);
+}
+
+.gallery-stack-card {
+  position: absolute;
+  inset: 0;
+  background: var(--color-white-warm);
+  border-radius: 6px;
+  padding: 12px 12px 20px;
+  box-shadow: 0 6px 24px rgba(65,51,59,0.16), 0 2px 6px rgba(65,51,59,0.08);
+  border: 1px solid rgba(217,184,196,0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transform-origin: bottom center;
+}
+
+.gallery-stack-frame {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 3px;
+  background: var(--color-pink-pastel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-stack-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.gallery-stack-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--text-muted);
+  width: 100%;
+  height: 100%;
+  font-size: 2.5rem;
+}
+
+.gallery-stack-placeholder p {
+  font-size: 0.75rem;
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.gallery-stack-meta {
+  padding: 0 2px;
+  flex-shrink: 0;
+}
+
+.gallery-stack-caption {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin: 0 0 3px;
+}
+
+.gallery-stack-date {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.gallery-stack-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+  text-align: center;
+  height: 1.4em;
+}
+
+/* ── Grid view ── */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  padding: var(--space-sm);
+  width: 100%;
+}
+
+.photo-card-grid {
+  background: var(--color-white-warm);
+  border-radius: 4px;
+  padding: 10px 10px 18px;
+  box-shadow: 0 4px 16px rgba(65,51,59,0.14), 0 1px 4px rgba(65,51,59,0.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  border: 1px solid rgba(217,184,196,0.2);
+  width: 100%;
+  transform: rotate(var(--rotation, 0deg));
+  transition: box-shadow var(--transition-base), transform var(--transition-base);
+}
+
+.photo-card-grid:hover {
+  box-shadow: 0 8px 32px rgba(65,51,59,0.2);
+  transform: rotate(0deg) translateY(-6px) scale(1.02);
+}
+
+.photo-grid-frame {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--color-pink-pastel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-grid-img {
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  display: block;
+}
+
+/* ── Modal ── */
+.gallery-modal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.gallery-modal-frame {
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-pink-pastel);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery-modal-img {
+  width: 100%;
+  height: auto;
+  max-height: 60dvh;
+  object-fit: contain;
+  display: block;
+}
+
+.gallery-modal-meta { text-align: center; }
+
+.gallery-modal-caption {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-xs);
+}
+
+.gallery-modal-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .gallery-stack { width: 280px; height: 400px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 380px) {
+  .gallery-stack { width: 240px; height: 360px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-sm); }
+}

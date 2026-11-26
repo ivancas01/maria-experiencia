@@ -1,0 +1,88 @@
+.welcome-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome-bg-accents {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.welcome-star {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  font-size: var(--size, 1rem);
+  color: var(--color-gold);
+  animation-delay: var(--delay, 0s);
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.welcome-card {
+  text-align: center;
+  max-width: 540px;
+  width: 100%;
+  padding: var(--space-2xl) var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.welcome-greeting {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.welcome-title {
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.welcome-body {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 400px;
+  margin: 0;
+}
+
+.welcome-divider {
+  width: 60px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--color-mauve), transparent);
+  transform-origin: center;
+  margin: var(--space-sm) 0;
+}
+
+.welcome-hint {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+  margin: 0;
+}
+
+.welcome-btn {
+  margin-top: var(--space-sm);
+  font-size: 1.05rem;
+  padding: 0.85rem 2.5rem;
+}
+
+.welcome-flowers {
+  display: flex;
+  gap: var(--space-md);
+  font-size: 1.5rem;
+  opacity: 0.7;
+}
