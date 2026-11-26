@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { assetUrl } from '../../utils/assetUrl.js';
 import './PhotoCard.css';
 
 export function PhotoCard({ item, onClick, index }) {
@@ -16,7 +17,7 @@ export function PhotoCard({ item, onClick, index }) {
     >
       <div className="photo-frame">
         {item.src ? (
-          <img src={item.src} alt={item.alt} className="photo-img" loading="lazy" />
+          <img src={assetUrl(item.src)} alt={item.alt} className="photo-img" loading="lazy" />
         ) : (
           <div className="photo-placeholder" aria-label={item.alt}>
             <span className="placeholder-icon">📷</span>

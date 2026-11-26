@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { galleryItems } from '../../data/gallery.js';
 import { Modal } from '../../components/Modal/Modal.jsx';
+import { assetUrl } from '../../utils/assetUrl.js';
 import './Gallery.css';
 
 export function Gallery() {
@@ -76,7 +77,7 @@ export function Gallery() {
                       >
                         <div className="gallery-stack-frame">
                           {item.src ? (
-                            <img src={item.src} alt={item.alt} className="gallery-stack-img" />
+                            <img src={assetUrl(item.src)} alt={item.alt} className="gallery-stack-img" />
                           ) : (
                             <div className="gallery-stack-placeholder">
                               <span>📷</span>
@@ -129,7 +130,7 @@ export function Gallery() {
                       >
                         <div className="photo-grid-frame">
                           {item.src ? (
-                            <img src={item.src} alt={item.alt} className="photo-grid-img" />
+                            <img src={assetUrl(item.src)} alt={item.alt} className="photo-grid-img" />
                           ) : (
                             <div className="gallery-stack-placeholder">
                               <span>📷</span>
@@ -155,7 +156,7 @@ export function Gallery() {
           <div className="gallery-modal">
             <div className="gallery-modal-frame">
               {selected.src ? (
-                <img src={selected.src} alt={selected.alt} className="gallery-modal-img" />
+                <img src={assetUrl(selected.src)} alt={selected.alt} className="gallery-modal-img" />
               ) : (
                 <div className="gallery-stack-placeholder">
                   <span>📷</span>

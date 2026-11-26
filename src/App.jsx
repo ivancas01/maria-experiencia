@@ -3,6 +3,7 @@ import { usePersistedState } from './hooks/usePersistedState.js';
 import { AnimatePresence, motion } from 'framer-motion';
 import { useNavigation } from './hooks/useNavigation.js';
 import { useAudio } from './hooks/useAudio.js';
+import { assetUrl } from './utils/assetUrl.js';
 import { Navigation } from './components/Navigation/Navigation.jsx';
 import { MusicPlayer } from './components/MusicPlayer/MusicPlayer.jsx';
 import { AudioPrompt } from './components/AudioPrompt/AudioPrompt.jsx';
@@ -24,7 +25,7 @@ const pageVariants = {
 
 export default function App() {
   const nav = useNavigation();
-  const audio = useAudio('/audio/hasta-donde-te-quiero.mp3');
+  const audio = useAudio(assetUrl('audio/hasta-donde-te-quiero.mp3'));
   const [showAudioPrompt, setShowAudioPrompt] = useState(true);
 
   function handleAudioAccept() {
