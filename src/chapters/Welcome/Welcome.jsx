@@ -4,12 +4,13 @@ import { assetUrl } from '../../utils/assetUrl';
 import './Welcome.css';
 
 const LETTER_LINES = [
-  { delay: 0.6, text: 'María,' },
-  { delay: 1.1, text: 'No sé bien cómo empezar esto, pero creo que lo más honesto es decirte que te extraño.' },
-  { delay: 1.8, text: 'Hay momentos en los que sin razón aparente me acuerdo de ti, de tu sonrisa, de cómo hablas, de cómo haces que todo parezca un poco más bonito.' },
-  { delay: 2.6, text: 'No es que quiera que sepas todo lo que pienso —aunque creo que ya te lo imaginas— sino que a veces uno solo necesita decirlo, aunque sea así, en silencio.' },
-  { delay: 3.3, text: 'Te extraño, María. Y eso me parece lo más bonito y lo más complicado al mismo tiempo.' },
-  { delay: 4.0, text: '— Spider-man 🕷️' },
+  { delay: 0.6,  text: 'Hola, María,' },
+  { delay: 1.1,  text: 'No sé bien cómo empezar esto. Supongo que no hay una forma bonita de decirle a alguien que lo extrañas, así que voy a ser honesto: te extraño.' },
+  { delay: 2.0,  text: 'Han sido unas semanas difíciles. Me acostumbré tanto a ti, a tu presencia, a saber que estabas ahí, que ahora hay un silencio que no termina de sentirse normal.' },
+  { delay: 3.0,  text: 'No pretendo que vuelvas. Sé que quizás eso sea egoísta de mi parte, pero en el fondo, si soy completamente honesto, me encantaría que así fuera.' },
+  { delay: 4.0,  text: 'Tal vez estés mejor ahora. Tal vez estés encontrando la paz que tanto necesitabas, y si es así, me alegra. De verdad te deseo que todo te esté saliendo bien, que estés siendo feliz, que nada te pese.' },
+  { delay: 5.1,  text: 'Y si algún día llegas a necesitar a alguien con quien hablar, quería que supieras que yo voy a estar aquí. Solo tienes que llamarme.' },
+  { delay: 6.0,  text: 'Atte: Iván Torres' },
 ];
 
 export function Welcome({ onNext }) {
@@ -91,7 +92,7 @@ export function Welcome({ onNext }) {
             className="letter-divider"
             initial={{ scaleX: 0 }}
             animate={{ scaleX: 1 }}
-            transition={{ delay: 4.6, duration: 0.6 }}
+            transition={{ delay: 6.6, duration: 0.6 }}
             aria-hidden="true"
           />
 
@@ -99,7 +100,7 @@ export function Welcome({ onNext }) {
             className="letter-actions"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 5.0, duration: 0.6 }}
+            transition={{ delay: 7.0, duration: 0.6 }}
           >
             <button
               className="btn btn-ghost letter-btn-repeat"
