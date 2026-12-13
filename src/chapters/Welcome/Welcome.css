@@ -1,88 +1,168 @@
 .welcome-wrapper {
   position: relative;
+  width: 100%;
+  min-height: 100dvh;
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.welcome-bg-accents {
+/* ── Fondo ── */
+.welcome-bg {
+  position: absolute;
+  inset: -6%;
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+  filter: brightness(0.38) saturate(0.7) sepia(0.25);
+  transition: filter 0.3s;
+}
+
+.welcome-overlay {
   position: absolute;
   inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(65, 51, 59, 0.55) 0%,
+    rgba(20, 10, 15, 0.72) 60%,
+    rgba(65, 51, 59, 0.6) 100%
+  );
   pointer-events: none;
-  overflow: hidden;
 }
 
-.welcome-star {
+/* ── Corazón gris parallax ── */
+.welcome-heart {
   position: absolute;
-  left: var(--x);
-  top: var(--y);
-  font-size: var(--size, 1rem);
-  color: var(--color-gold);
-  animation-delay: var(--delay, 0s);
+  bottom: 6%;
+  right: 5%;
+  width: clamp(90px, 16vw, 180px);
+  opacity: 0.12;
+  pointer-events: none;
+  will-change: transform;
 }
 
-.welcome-content {
+.welcome-heart svg {
+  width: 100%;
+  height: auto;
+  fill: #b0a8b0;
+  filter: blur(1px);
+}
+
+/* ── Stage ── */
+.welcome-stage {
+  position: relative;
+  z-index: 10;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: var(--space-xl);
+  justify-content: center;
+  width: 100%;
+  min-height: 100dvh;
+  padding: var(--space-xl) var(--space-md);
+  box-sizing: border-box;
 }
 
-.welcome-card {
-  text-align: center;
-  max-width: 540px;
+/* ── Carta ── */
+.welcome-letter {
+  max-width: 560px;
   width: 100%;
   padding: var(--space-2xl) var(--space-xl);
+  background: rgba(255, 248, 240, 0.08);
+  backdrop-filter: blur(18px) saturate(1.2);
+  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  border: 1px solid rgba(255, 248, 240, 0.18);
+  border-radius: var(--radius-xl);
+  box-shadow:
+    0 8px 40px rgba(0, 0, 0, 0.45),
+    0 2px 10px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  will-change: transform;
+}
+
+.letter-top-accent {
+  text-align: center;
+  letter-spacing: 0.6em;
+  color: rgba(216, 183, 122, 0.6);
+  font-size: 0.8rem;
+  margin-bottom: var(--space-lg);
+}
+
+.letter-body {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: var(--space-md);
 }
 
-.welcome-greeting {
+.letter-salute {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 1.1rem;
-  color: var(--text-muted);
+  font-size: clamp(1.3rem, 4vw, 1.7rem);
+  color: rgba(255, 248, 240, 0.95);
   margin: 0;
 }
 
-.welcome-title {
-  font-size: clamp(1.6rem, 5vw, 2.4rem);
+.letter-para {
+  font-size: clamp(0.9rem, 2.5vw, 1rem);
+  line-height: 1.85;
+  color: rgba(255, 248, 240, 0.78);
   margin: 0;
-  color: var(--text-primary);
 }
 
-.welcome-body {
+.letter-sign {
+  font-family: var(--font-serif);
+  font-style: italic;
   font-size: 1rem;
-  color: var(--text-secondary);
-  line-height: 1.8;
-  max-width: 400px;
+  color: rgba(216, 183, 122, 0.85);
   margin: 0;
-}
-
-.welcome-divider {
-  width: 60px;
-  height: 1.5px;
-  background: linear-gradient(90deg, transparent, var(--color-mauve), transparent);
-  transform-origin: center;
-  margin: var(--space-sm) 0;
-}
-
-.welcome-hint {
-  font-size: 0.875rem;
-  color: var(--text-muted);
-  letter-spacing: 0.03em;
-  margin: 0;
-}
-
-.welcome-btn {
   margin-top: var(--space-sm);
-  font-size: 1.05rem;
-  padding: 0.85rem 2.5rem;
+  text-align: right;
 }
 
-.welcome-flowers {
+.letter-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(216, 183, 122, 0.4), transparent);
+  transform-origin: center;
+  margin: var(--space-lg) 0 var(--space-md);
+}
+
+.letter-actions {
   display: flex;
   gap: var(--space-md);
-  font-size: 1.5rem;
-  opacity: 0.7;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.letter-btn-repeat {
+  color: rgba(255, 248, 240, 0.65);
+  border-color: rgba(255, 248, 240, 0.25);
+  font-size: 0.9rem;
+  padding: 0.65rem 1.5rem;
+}
+
+.letter-btn-repeat:hover {
+  color: rgba(255, 248, 240, 0.9);
+  border-color: rgba(255, 248, 240, 0.5);
+  background: rgba(255, 248, 240, 0.08);
+}
+
+.letter-btn-next {
+  font-size: 0.95rem;
+  padding: 0.75rem 2rem;
+}
+
+/* ── Mobile ── */
+@media (max-width: 480px) {
+  .welcome-letter {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .letter-actions {
+    flex-direction: column;
+  }
+
+  .letter-btn-repeat,
+  .letter-btn-next {
+    width: 100%;
+    text-align: center;
+  }
 }
